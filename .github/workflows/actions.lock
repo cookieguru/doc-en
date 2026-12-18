@@ -15,6 +15,11 @@ workflows:
     '.github/workflows/integrate.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
+    '.github/workflows/manual-checks.yaml':
+        - 'actions/checkout@v7.0.1'
+        - 'actions/download-artifact@v8.0.2'
+        - 'actions/upload-artifact@v7.0.2'
+        - 'shivammathur/setup-php@2.40.0'
     '.github/workflows/migrated-extensions.yaml':
         - 'actions/checkout@v7.0.1'
 dependencies:
